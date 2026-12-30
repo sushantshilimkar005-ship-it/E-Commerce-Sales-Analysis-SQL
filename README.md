@@ -206,12 +206,12 @@ Brazilian E-Commerce Public Dataset by Olist – Kaggle
 
 https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
-## 👨‍💻 Author
+## Author : Sushant Shilimkar
+📧 Email:sushantshilimkar005@gmail.com
 
-**Sushant Shilimkar**
+🔗 LinkedIn: https://www.linkedin.com/in/sushant-shilimkar-24b7a2351?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
-- GitHub: https://github.com/sushantshilimkar005-ship-it
-- LinkedIn: https://www.linkedin.com/in/sushant-shilimkar-24b7a2351
+💻 GitHub: https://github.com/sushantshilimkar005-ship-it Aspiring Data Analyst  
 
 ## ⭐ Project Status
 
