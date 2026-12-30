@@ -221,4 +221,10 @@ Completed – Database creation, CSV data import, and 40 SQL analysis queries.
 
 If you find this project useful, feel free to explore the SQL queries and analysis.
 
+👨‍💻 Author : Sushant Shilimkar
+📧 Email:sushantshilimkar005@gmail.com
+
+🔗 LinkedIn: https://www.linkedin.com/in/sushant-shilimkar-24b7a2351?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+💻 GitHub: https://github.com/sushantshilimkar005-ship-it Aspiring Data Analyst | SQL Enthusiast
 **Thank you for visiting my project!**
